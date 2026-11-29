@@ -348,6 +348,8 @@ textarea#io::placeholder{color:var(--muted)}
 .foot{font-size:12.5px;color:var(--muted);border-top:1px solid var(--edge);padding-top:14px}
 .foot:empty{display:none}
 .foot.alert{color:var(--bad)}
+.legal{margin:0;font-size:12.5px;color:var(--muted)}
+.legal a{color:inherit}
 
 @media (prefers-reduced-motion: reduce){ *{transition:none !important;animation:none !important} }
 </style>
@@ -449,6 +451,7 @@ textarea#io::placeholder{color:var(--muted)}
   </div>
 
   <div class="foot" id="foot"></div>
+  <p class="legal"><a href="/impressum/">Impressum</a> · <a href="/privacy/" data-i18n="privacy">Privacy</a></p>
 </div>
 
 <script>
@@ -479,7 +482,7 @@ en: {
 
   ui: {
     easy:"Easy", medium:"Medium", hard:"Hard", expert:"Expert",
-    newPuzzle:"New puzzle", enterMine:"Enter my own", startPlaying:"Start playing",
+    newPuzzle:"New puzzle", enterMine:"Enter my own", startPlaying:"Start playing", privacy:"Privacy",
     cancel:"Cancel", pause:"Pause", resume:"Resume",
     padPlace:"Place a number", padNote:"Pencil in a note", padClue:"Type a clue into the selected cell",
     yourBoard:"Your board", clearBoard:"Clear board", copyText:"Copy as text", loadText:"Load pasted puzzle",
@@ -596,7 +599,7 @@ de: {
 
   ui: {
     easy:"Leicht", medium:"Mittel", hard:"Schwer", expert:"Experte",
-    newPuzzle:"Neues Rätsel", enterMine:"Eigenes eingeben", startPlaying:"Spielen",
+    newPuzzle:"Neues Rätsel", enterMine:"Eigenes eingeben", startPlaying:"Spielen", privacy:"Datenschutz",
     cancel:"Abbrechen", pause:"Pause", resume:"Weiter",
     padPlace:"Zahl setzen", padNote:"Notiz eintragen", padClue:"Vorgabe in die gewählte Zelle",
     yourBoard:"Dein Feld", clearBoard:"Feld leeren", copyText:"Als Text kopieren", loadText:"Eingefügtes Rätsel laden",
